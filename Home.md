@@ -2,9 +2,9 @@
 
 - [ ] Top
 - [ ] About
- 　- [ ] AboutDetails
+  - [ ] AboutDetails
 - [ ] Services
- 　- [ ] ServiceDetail
+  - [ ] ServiceDetail
 - [ ] EventList
   - [ ] EventDetail
 

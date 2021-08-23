@@ -1,27 +1,34 @@
 ## ページ構成
 
 - [ ] Top
+  - [ ] HeroImage
+  - [ ] Header
   - [ ] About
     - [ ] AboutDetails
   - [ ] Services
     - [ ] ServiceDetail
     - [ ] EventList
       - [ ] EventDetail
+  - [ ] TeamMembers
+    - [ ] CEOGreeting
+  - [ ] Hews
+    - [ ] NewsArchive
+      - [ ] NewsDetail
+  - [ ] Footer
 
 ## コンポーネント
 
-- [ ] index.tsx
+- [ ] index.tsx DOM出力
 - [ ] About.tsx
 - [ ] App.test.tsx
-- [ ] App.tsx
-- [ ] Event.tsx
+- [ ] App.tsx アプリケーション　ルーティングはここで実装。
 - [ ] Footer.tsx
 - [ ] Header.tsx
 - [ ] News.tsx
 - [ ] Services.tsx
 - [ ] Team.tsx
-- [ ] Top.tsx
-- [ ] details (D)
+- [ ] Top.tsx　トップページ　コンポーネントはここで出力
+- [ ] details (D)　詳細記事とアーカイブ、記事一覧などはこのディレクトリに
   - [ ] AboutDetails.tsx
   - [ ] EventDetails.tsx
   - [ ] EventList.tsx

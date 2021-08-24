@@ -24,6 +24,7 @@
 - [ ] App.tsx アプリケーション　ルーティングはここで実装。
 - [ ] Footer.tsx
 - [ ] Header.tsx
+- [ ] HeroImage.tsx
 - [ ] News.tsx
 - [ ] Services.tsx
 - [ ] Team.tsx

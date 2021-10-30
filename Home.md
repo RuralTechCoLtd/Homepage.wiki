@@ -35,7 +35,9 @@
 - [ ] Team.tsx
 - [ ] Top.tsx　トップページ　コンポーネントはここで出力
 - [ ] details (D)　詳細記事とアーカイブ、記事一覧などはこのディレクトリに
-  - [ ] AboutDetails.tsx
+  - [ ] AssistDetails.tsx
+  - [ ] HogeDetails.tsx
+  - [ ] HugaDetails.tsx...
   - [ ] EventDetails.tsx
   - [ ] EventList.tsx
   - [ ] Greeting.tsx

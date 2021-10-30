@@ -6,14 +6,19 @@
   - [ ] About
     - [ ] AboutDetails
   - [ ] Services
-    - [ ] ServiceDetail
+    - [ ] AssistDetail
+    - [ ] HogeDeteils
+    - [ ] HugaDetatails...
     - [ ] EventList
       - [ ] EventDetail
+      - [ ] HogeDeteils
+      - [ ] HugaDetatails...
+
   - [ ] TeamMembers
     - [ ] CEOGreeting
   - [ ] Hews
     - [ ] NewsArchive
-      - [ ] NewsDetail
+      - [ ] NewsDetails
   - [ ] Footer
 
 ## コンポーネント

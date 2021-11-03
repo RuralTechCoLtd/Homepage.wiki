@@ -6,13 +6,12 @@
   - [ ] About
     - [ ] AboutDetails
   - [ ] Services
-    - [ ] AssistDetail
-    - [ ] HogeDeteils
-    - [ ] HugaDetatails...
+    - [ ] Assist
+    - [ ] EntrustedDevelopment
+    - [ ] PackagedApplication
     - [ ] EventList
-      - [ ] EventDetail
-      - [ ] HogeDeteils
-      - [ ] HugaDetatails...
+      - [ ] EventHoge
+      - [ ] EventHuga
 
   - [ ] TeamMembers
     - [ ] CEOGreeting
